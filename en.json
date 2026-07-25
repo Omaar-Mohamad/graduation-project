@@ -1,0 +1,312 @@
+{
+  "common": {
+    "appName": "VoyageAI",
+    "tagline": "رفيقك الذكي في السفر",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "close": "إغلاق",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "view": "عرض",
+    "share": "مشاركة",
+    "download": "تحميل",
+    "yes": "نعم",
+    "no": "لا",
+    "or": "أو"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "features": "المميزات",
+    "destinations": "الوجهات",
+    "pricing": "الأسعار",
+    "about": "عن التطبيق",
+    "login": "تسجيل الدخول",
+    "register": "ابدأ الآن",
+    "dashboard": "لوحة التحكم",
+    "trips": "رحلاتي",
+    "planner": "المخطط الذكي",
+    "map": "خريطة السفر",
+    "expenses": "المصروفات",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "landing": {
+    "hero": {
+      "badge": "تخطيط السفر بالذكاء الاصطناعي",
+      "title": "خطط لرحلة أحلامك مع",
+      "titleHighlight": "الذكاء الاصطناعي",
+      "subtitle": "VoyageAI يُنشئ خططاً سفر مخصصة تتناسب مع ميزانيتك وأسلوبك واهتماماتك. اكتشف العالم بشكل أذكى.",
+      "cta": "ابدأ التخطيط مجاناً",
+      "ctaSecondary": "شاهد العرض",
+      "stats": {
+        "trips": "رحلة مخططة",
+        "countries": "دولة مغطاة",
+        "travelers": "مسافر سعيد",
+        "satisfaction": "معدل الرضا"
+      }
+    },
+    "search": {
+      "destination": "أين تريد الذهاب؟",
+      "dates": "تواريخ السفر",
+      "travelers": "عدد المسافرين",
+      "budget": "الميزانية",
+      "plan": "خطط رحلتي"
+    },
+    "features": {
+      "title": "كل ما تحتاجه للسفر بذكاء",
+      "subtitle": "مدعوم بالذكاء الاصطناعي المتقدم لجعل كل رحلة لا تُنسى",
+      "aiPlanning": {
+        "title": "تخطيط الرحلات بالذكاء الاصطناعي",
+        "description": "احصل على خطة سفر كاملة ومخصصة تُنشأ في ثوانٍ بواسطة ذكائنا الاصطناعي المتقدم."
+      },
+      "budgetPlanner": {
+        "title": "مخطط الميزانية الذكي",
+        "description": "وزّع ميزانيتك بذكاء على الإقامة والطعام والنقل والأنشطة."
+      },
+      "interactiveMaps": {
+        "title": "خرائط تفاعلية",
+        "description": "تصور رحلتك كاملة على خريطة تفاعلية مع تحديد جميع المعالم."
+      },
+      "expenseTracker": {
+        "title": "تتبع المصروفات",
+        "description": "تتبع الإنفاق في الوقت الفعلي ولا تتجاوز ميزانيتك أبداً أثناء السفر."
+      },
+      "weatherInsights": {
+        "title": "رؤى الطقس",
+        "description": "احصل على توصيات ذكية بناءً على الطقس الحالي في وجهتك."
+      },
+      "hiddenGems": {
+        "title": "الجواهر الخفية",
+        "description": "اكتشف أماكن محلية فريدة لا يجدها معظم السياح."
+      }
+    },
+    "destinations": {
+      "title": "الوجهات الشعبية",
+      "subtitle": "استكشف أجمل الأماكن في العالم",
+      "viewAll": "عرض جميع الوجهات"
+    },
+    "testimonials": {
+      "title": "يحبه المسافرون حول العالم",
+      "subtitle": "انضم إلى آلاف المسافرين الذين يخططون بذكاء مع VoyageAI"
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "subtitle": "كل ما تحتاج معرفته عن VoyageAI"
+    },
+    "cta": {
+      "title": "هل أنت مستعد لاستكشاف العالم؟",
+      "subtitle": "انضم إلى آلاف المسافرين الذين يخططون بذكاء مع الذكاء الاصطناعي",
+      "button": "ابدأ مجاناً اليوم"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "مرحباً بعودتك",
+      "subtitle": "سجّل دخولك إلى حساب VoyageAI",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "submit": "تسجيل الدخول",
+      "noAccount": "ليس لديك حساب؟",
+      "register": "إنشاء حساب",
+      "orContinueWith": "أو المتابعة باستخدام",
+      "google": "المتابعة مع Google"
+    },
+    "register": {
+      "title": "إنشاء حسابك",
+      "subtitle": "ابدأ في تخطيط رحلتك المثالية اليوم",
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "submit": "إنشاء الحساب",
+      "hasAccount": "لديك حساب بالفعل؟",
+      "login": "تسجيل الدخول",
+      "terms": "بإنشاء حساب، أنت توافق على",
+      "termsLink": "شروط الخدمة",
+      "and": "و",
+      "privacyLink": "سياسة الخصوصية",
+      "google": "المتابعة مع Google"
+    }
+  },
+  "dashboard": {
+    "welcome": "مرحباً بعودتك",
+    "subtitle": "إليك ما يحدث في رحلاتك",
+    "stats": {
+      "totalTrips": "إجمالي الرحلات",
+      "upcomingTrips": "الرحلات القادمة",
+      "totalSpent": "إجمالي الإنفاق",
+      "countriesVisited": "الدول التي زرتها"
+    },
+    "recentTrips": "الرحلات الأخيرة",
+    "quickActions": "إجراءات سريعة",
+    "aiAssistant": "المساعد الذكي",
+    "askAnything": "اسألني أي شيء عن السفر...",
+    "newTrip": "تخطيط رحلة جديدة",
+    "viewAll": "عرض الكل"
+  },
+  "trips": {
+    "title": "رحلاتي",
+    "subtitle": "إدارة جميع خطط سفرك",
+    "new": "رحلة جديدة",
+    "empty": "لا توجد رحلات بعد",
+    "emptySubtitle": "ابدأ بتخطيط مغامرتك الأولى",
+    "status": {
+      "planning": "قيد التخطيط",
+      "upcoming": "قادمة",
+      "ongoing": "جارية",
+      "completed": "مكتملة",
+      "cancelled": "ملغاة"
+    },
+    "details": {
+      "destination": "الوجهة",
+      "dates": "التواريخ",
+      "duration": "المدة",
+      "travelers": "المسافرون",
+      "budget": "الميزانية",
+      "style": "أسلوب السفر"
+    }
+  },
+  "planner": {
+    "title": "المخطط الذكي للسفر",
+    "subtitle": "أخبرنا عن رحلة أحلامك وسيُنشئ ذكاؤنا الاصطناعي الخطة المثالية",
+    "form": {
+      "destination": "الوجهة",
+      "destinationPlaceholder": "مثال: طوكيو، اليابان",
+      "startDate": "تاريخ البدء",
+      "endDate": "تاريخ الانتهاء",
+      "travelers": "عدد المسافرين",
+      "budget": "الميزانية الإجمالية",
+      "currency": "العملة",
+      "style": "أسلوب السفر",
+      "interests": "الاهتمامات",
+      "generate": "إنشاء الخطة",
+      "generating": "جاري إنشاء رحلتك المثالية..."
+    },
+    "styles": {
+      "luxury": "فاخر",
+      "budget": "اقتصادي",
+      "backpacker": "متجول",
+      "family": "عائلي",
+      "romantic": "رومانسي",
+      "adventure": "مغامرات",
+      "cultural": "ثقافي",
+      "business": "عمل",
+      "solo": "منفرد"
+    },
+    "interests": {
+      "culture": "الثقافة",
+      "food": "الطعام والمطبخ",
+      "nature": "الطبيعة",
+      "adventure": "المغامرة",
+      "history": "التاريخ",
+      "art": "الفن والمتاحف",
+      "nightlife": "الحياة الليلية",
+      "shopping": "التسوق",
+      "beaches": "الشواطئ",
+      "photography": "التصوير"
+    },
+    "itinerary": {
+      "title": "خطتك الشخصية",
+      "day": "اليوم",
+      "morning": "الصباح",
+      "afternoon": "بعد الظهر",
+      "evening": "المساء",
+      "accommodation": "الإقامة",
+      "meals": "الوجبات",
+      "transport": "المواصلات",
+      "budget": "الميزانية اليومية",
+      "tips": "نصائح السفر",
+      "save": "حفظ الخطة",
+      "regenerate": "إعادة الإنشاء",
+      "export": "تصدير PDF"
+    },
+    "result": {
+      "totalBudget": "الميزانية الإجمالية",
+      "bestTime": "أفضل وقت للزيارة",
+      "currency": "العملة",
+      "language": "اللغة",
+      "visa": "التأشيرة",
+      "hiddenGems": "أماكن مخفية",
+      "travelTips": "نصائح السفر",
+      "accommodation": "الإقامة",
+      "perNight": "/الليلة",
+      "free": "مجاني",
+      "share": "مشاركة",
+      "save": "حفظ",
+      "saveItinerary": "حفظ الخطة",
+      "regenerate": "إعادة الإنشاء",
+      "day": "اليوم",
+      "crafting": "يقوم الذكاء الاصطناعي بصياغة تجربة مخصصة لك",
+      "analyzing": "جاري تحليل الوجهة...",
+      "steps": {
+        "attractions": "البحث عن المعالم",
+        "routes": "تخطيط المسارات",
+        "hotels": "العثور على الفنادق",
+        "budget": "حساب الميزانية"
+      },
+      "budget": {
+        "accommodation": "الإقامة",
+        "food": "الطعام",
+        "transport": "المواصلات",
+        "activities": "الأنشطة",
+        "miscellaneous": "متفرقات"
+      }
+    }
+  },
+  "expenses": {
+    "title": "تتبع المصروفات",
+    "subtitle": "راقب إنفاقك أثناء السفر",
+    "add": "إضافة مصروف",
+    "total": "إجمالي الإنفاق",
+    "budget": "الميزانية الكلية",
+    "remaining": "المتبقي",
+    "categories": {
+      "accommodation": "الإقامة",
+      "food": "الطعام والمطاعم",
+      "transport": "المواصلات",
+      "activities": "الأنشطة",
+      "shopping": "التسوق",
+      "health": "الصحة",
+      "communication": "الاتصالات",
+      "visa": "التأشيرة والرسوم",
+      "insurance": "التأمين",
+      "other": "أخرى"
+    }
+  },
+  "map": {
+    "title": "خريطة السفر",
+    "subtitle": "تصور رحلتك",
+    "attractions": "المعالم السياحية",
+    "hotels": "الفنادق",
+    "restaurants": "المطاعم",
+    "myLocation": "موقعي",
+    "searchPlaceholder": "ابحث عن أي مدينة أو دولة...",
+    "loading": "جاري البحث عن الأماكن القريبة...",
+    "noResults": "لا توجد أماكن هنا. جرّب وجهة أخرى.",
+    "loadError": "تعذّر تحميل الأماكن. حاول مرة أخرى.",
+    "directions": "الاتجاهات"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "subtitle": "إدارة حسابك وتفضيلاتك",
+    "personalInfo": "المعلومات الشخصية",
+    "preferences": "التفضيلات",
+    "security": "الأمان",
+    "language": "اللغة",
+    "currency": "العملة",
+    "notifications": "الإشعارات",
+    "changePassword": "تغيير كلمة المرور",
+    "deleteAccount": "حذف الحساب"
+  }
+}

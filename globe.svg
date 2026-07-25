@@ -1,0 +1,256 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  emailVerified DateTime?
+  image         String?
+  password      String?
+  role          Role      @default(USER)
+  language      String    @default("en")
+  currency      String    @default("USD")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  accounts     Account[]
+  sessions     Session[]
+  trips        Trip[]
+  expenses     Expense[]
+  savedPlaces  SavedPlace[]
+  chatHistory  ChatMessage[]
+  preferences  Preference?
+
+  @@index([email])
+  @@map("users")
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}
+
+model Trip {
+  id               String     @id @default(cuid())
+  userId           String
+  title            String
+  destination      String
+  country          String
+  startDate        DateTime
+  endDate          DateTime
+  numberOfDays     Int
+  numberOfTravelers Int
+  budget           Float
+  currency         String     @default("USD")
+  travelStyle      TravelStyle
+  interests        String[]
+  status           TripStatus @default(PLANNING)
+  coverImage       String?
+  notes            String?    @db.Text
+  isPublic         Boolean    @default(false)
+  createdAt        DateTime   @default(now())
+  updatedAt        DateTime   @updatedAt
+
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  itineraries Itinerary[]
+  expenses    Expense[]
+  savedPlaces SavedPlace[]
+  chatHistory ChatMessage[]
+
+  @@index([userId])
+  @@index([destination])
+  @@index([status])
+  @@map("trips")
+}
+
+model Itinerary {
+  id          String   @id @default(cuid())
+  tripId      String
+  day         Int
+  date        DateTime
+  title       String
+  description String?  @db.Text
+  activities  Json
+  meals       Json?
+  transport   Json?
+  budget      Float?
+  notes       String?  @db.Text
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  trip Trip @relation(fields: [tripId], references: [id], onDelete: Cascade)
+
+  @@index([tripId])
+  @@index([day])
+  @@map("itineraries")
+}
+
+model Expense {
+  id          String          @id @default(cuid())
+  userId      String
+  tripId      String?
+  title       String
+  amount      Float
+  currency    String          @default("USD")
+  category    ExpenseCategory
+  date        DateTime        @default(now())
+  notes       String?
+  receipt     String?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  user User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trip Trip? @relation(fields: [tripId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([tripId])
+  @@index([category])
+  @@map("expenses")
+}
+
+model SavedPlace {
+  id          String   @id @default(cuid())
+  userId      String
+  tripId      String?
+  name        String
+  description String?  @db.Text
+  category    String
+  address     String?
+  city        String?
+  country     String?
+  latitude    Float?
+  longitude   Float?
+  rating      Float?
+  imageUrl    String?
+  website     String?
+  openingHours Json?
+  createdAt   DateTime @default(now())
+
+  user User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trip Trip? @relation(fields: [tripId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([tripId])
+  @@map("saved_places")
+}
+
+model ChatMessage {
+  id        String      @id @default(cuid())
+  userId    String
+  tripId    String?
+  role      MessageRole
+  content   String      @db.Text
+  metadata  Json?
+  createdAt DateTime    @default(now())
+
+  user User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trip Trip? @relation(fields: [tripId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([tripId])
+  @@map("chat_messages")
+}
+
+model Preference {
+  id                String   @id @default(cuid())
+  userId            String   @unique
+  defaultCurrency   String   @default("USD")
+  defaultLanguage   String   @default("en")
+  travelStyle       TravelStyle?
+  dietaryRestrictions String[]
+  accessibilityNeeds String[]
+  preferredAirlines String[]
+  notificationsEnabled Boolean @default(true)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("preferences")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum TripStatus {
+  PLANNING
+  UPCOMING
+  ONGOING
+  COMPLETED
+  CANCELLED
+}
+
+enum TravelStyle {
+  LUXURY
+  BUDGET
+  BACKPACKER
+  FAMILY
+  ROMANTIC
+  ADVENTURE
+  CULTURAL
+  BUSINESS
+  SOLO
+}
+
+enum ExpenseCategory {
+  ACCOMMODATION
+  FOOD
+  TRANSPORT
+  ACTIVITIES
+  SHOPPING
+  HEALTH
+  COMMUNICATION
+  VISA
+  INSURANCE
+  OTHER
+}
+
+enum MessageRole {
+  USER
+  ASSISTANT
+  SYSTEM
+}

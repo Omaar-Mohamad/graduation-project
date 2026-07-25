@@ -1,0 +1,312 @@
+{
+  "common": {
+    "appName": "VoyageAI",
+    "tagline": "Your AI-Powered Travel Companion",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "share": "Share",
+    "download": "Download",
+    "yes": "Yes",
+    "no": "No",
+    "or": "or"
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "destinations": "Destinations",
+    "pricing": "Pricing",
+    "about": "About",
+    "login": "Sign In",
+    "register": "Get Started",
+    "dashboard": "Dashboard",
+    "trips": "My Trips",
+    "planner": "AI Planner",
+    "map": "Travel Map",
+    "expenses": "Expenses",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Sign Out"
+  },
+  "landing": {
+    "hero": {
+      "badge": "AI-Powered Travel Planning",
+      "title": "Plan Your Dream Trip with",
+      "titleHighlight": "Artificial Intelligence",
+      "subtitle": "VoyageAI creates personalized travel itineraries tailored to your budget, style, and interests. Explore the world smarter.",
+      "cta": "Start Planning Free",
+      "ctaSecondary": "Watch Demo",
+      "stats": {
+        "trips": "Trips Planned",
+        "countries": "Countries Covered",
+        "travelers": "Happy Travelers",
+        "satisfaction": "Satisfaction Rate"
+      }
+    },
+    "search": {
+      "destination": "Where do you want to go?",
+      "dates": "Travel Dates",
+      "travelers": "Travelers",
+      "budget": "Budget",
+      "plan": "Plan My Trip"
+    },
+    "features": {
+      "title": "Everything You Need to Travel Smarter",
+      "subtitle": "Powered by advanced AI to make every journey unforgettable",
+      "aiPlanning": {
+        "title": "AI Trip Planning",
+        "description": "Get a complete personalized itinerary generated in seconds by our advanced AI."
+      },
+      "budgetPlanner": {
+        "title": "Smart Budget Planner",
+        "description": "Distribute your budget intelligently across accommodation, food, transport, and activities."
+      },
+      "interactiveMaps": {
+        "title": "Interactive Maps",
+        "description": "Visualize your entire journey on an interactive map with all attractions pinned."
+      },
+      "expenseTracker": {
+        "title": "Expense Tracker",
+        "description": "Track spending in real-time and never go over budget while traveling."
+      },
+      "weatherInsights": {
+        "title": "Weather Insights",
+        "description": "Get AI recommendations based on real-time weather at your destination."
+      },
+      "hiddenGems": {
+        "title": "Hidden Gems",
+        "description": "Discover unique local spots that most tourists never find."
+      }
+    },
+    "destinations": {
+      "title": "Popular Destinations",
+      "subtitle": "Explore the world's most breathtaking places",
+      "viewAll": "View All Destinations"
+    },
+    "testimonials": {
+      "title": "Loved by Travelers Worldwide",
+      "subtitle": "Join thousands of travelers who plan smarter with VoyageAI"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about VoyageAI"
+    },
+    "cta": {
+      "title": "Ready to Explore the World?",
+      "subtitle": "Join thousands of travelers planning smarter with AI",
+      "button": "Start Free Today"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your VoyageAI account",
+      "email": "Email address",
+      "password": "Password",
+      "forgotPassword": "Forgot password?",
+      "submit": "Sign In",
+      "noAccount": "Don't have an account?",
+      "register": "Create account",
+      "orContinueWith": "Or continue with",
+      "google": "Continue with Google"
+    },
+    "register": {
+      "title": "Create your account",
+      "subtitle": "Start planning your perfect trip today",
+      "name": "Full name",
+      "email": "Email address",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in",
+      "terms": "By creating an account, you agree to our",
+      "termsLink": "Terms of Service",
+      "and": "and",
+      "privacyLink": "Privacy Policy",
+      "google": "Continue with Google"
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "subtitle": "Here's what's happening with your travels",
+    "stats": {
+      "totalTrips": "Total Trips",
+      "upcomingTrips": "Upcoming Trips",
+      "totalSpent": "Total Spent",
+      "countriesVisited": "Countries Visited"
+    },
+    "recentTrips": "Recent Trips",
+    "quickActions": "Quick Actions",
+    "aiAssistant": "AI Assistant",
+    "askAnything": "Ask me anything about travel...",
+    "newTrip": "Plan New Trip",
+    "viewAll": "View All"
+  },
+  "trips": {
+    "title": "My Trips",
+    "subtitle": "Manage all your travel plans",
+    "new": "New Trip",
+    "empty": "No trips yet",
+    "emptySubtitle": "Start planning your first adventure",
+    "status": {
+      "planning": "Planning",
+      "upcoming": "Upcoming",
+      "ongoing": "Ongoing",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "details": {
+      "destination": "Destination",
+      "dates": "Dates",
+      "duration": "Duration",
+      "travelers": "Travelers",
+      "budget": "Budget",
+      "style": "Travel Style"
+    }
+  },
+  "planner": {
+    "title": "AI Travel Planner",
+    "subtitle": "Tell us about your dream trip and our AI will create the perfect itinerary",
+    "form": {
+      "destination": "Destination",
+      "destinationPlaceholder": "e.g. Tokyo, Japan",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "travelers": "Number of Travelers",
+      "budget": "Total Budget",
+      "currency": "Currency",
+      "style": "Travel Style",
+      "interests": "Interests",
+      "generate": "Generate Itinerary",
+      "generating": "Generating your perfect trip..."
+    },
+    "styles": {
+      "luxury": "Luxury",
+      "budget": "Budget",
+      "backpacker": "Backpacker",
+      "family": "Family",
+      "romantic": "Romantic",
+      "adventure": "Adventure",
+      "cultural": "Cultural",
+      "business": "Business",
+      "solo": "Solo"
+    },
+    "interests": {
+      "culture": "Culture",
+      "food": "Food & Cuisine",
+      "nature": "Nature",
+      "adventure": "Adventure",
+      "history": "History",
+      "art": "Art & Museums",
+      "nightlife": "Nightlife",
+      "shopping": "Shopping",
+      "beaches": "Beaches",
+      "photography": "Photography"
+    },
+    "itinerary": {
+      "title": "Your Personalized Itinerary",
+      "day": "Day",
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "accommodation": "Accommodation",
+      "meals": "Meals",
+      "transport": "Transport",
+      "budget": "Daily Budget",
+      "tips": "Travel Tips",
+      "save": "Save Itinerary",
+      "regenerate": "Regenerate",
+      "export": "Export PDF"
+    },
+    "result": {
+      "totalBudget": "Total Budget",
+      "bestTime": "Best Time to Visit",
+      "currency": "Currency",
+      "language": "Language",
+      "visa": "Visa",
+      "hiddenGems": "Hidden Gems",
+      "travelTips": "Travel Tips",
+      "accommodation": "Accommodation",
+      "perNight": "/night",
+      "free": "Free",
+      "share": "Share",
+      "save": "Save",
+      "saveItinerary": "Save Itinerary",
+      "regenerate": "Regenerate",
+      "day": "Day",
+      "crafting": "Our AI is crafting a personalized experience just for you",
+      "analyzing": "Analyzing destination...",
+      "steps": {
+        "attractions": "Researching attractions",
+        "routes": "Planning routes",
+        "hotels": "Finding hotels",
+        "budget": "Calculating budget"
+      },
+      "budget": {
+        "accommodation": "Accommodation",
+        "food": "Food",
+        "transport": "Transport",
+        "activities": "Activities",
+        "miscellaneous": "Miscellaneous"
+      }
+    }
+  },
+  "expenses": {
+    "title": "Expense Tracker",
+    "subtitle": "Monitor your travel spending",
+    "add": "Add Expense",
+    "total": "Total Spent",
+    "budget": "Total Budget",
+    "remaining": "Remaining",
+    "categories": {
+      "accommodation": "Accommodation",
+      "food": "Food & Dining",
+      "transport": "Transport",
+      "activities": "Activities",
+      "shopping": "Shopping",
+      "health": "Health",
+      "communication": "Communication",
+      "visa": "Visa & Fees",
+      "insurance": "Insurance",
+      "other": "Other"
+    }
+  },
+  "map": {
+    "title": "Travel Map",
+    "subtitle": "Visualize your journey",
+    "attractions": "Attractions",
+    "hotels": "Hotels",
+    "restaurants": "Restaurants",
+    "myLocation": "My Location",
+    "searchPlaceholder": "Search any city or country...",
+    "loading": "Finding places nearby...",
+    "noResults": "No places found here. Try another destination.",
+    "loadError": "Couldn't load places. Please try again.",
+    "directions": "Directions"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Manage your account and preferences",
+    "personalInfo": "Personal Information",
+    "preferences": "Preferences",
+    "security": "Security",
+    "language": "Language",
+    "currency": "Currency",
+    "notifications": "Notifications",
+    "changePassword": "Change Password",
+    "deleteAccount": "Delete Account"
+  }
+}
